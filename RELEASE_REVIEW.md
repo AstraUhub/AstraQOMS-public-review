@@ -2,7 +2,7 @@
 
 ## Estado
 
-Preparación local verificada. No hay remoto configurado ni publicación realizada.
+Publicación verificada en `AstraUhub/AstraQOMS-public-review`; rama `main`.
 
 ## Identidad disponible
 
@@ -20,7 +20,7 @@ El commit raíz y los commits internos de procedencia examinados atribuyen el tr
 
 1. Licencia adoptada: Apache-2.0; texto completo en `LICENSE`.
 2. Atribución registrada: Eduardo Benitez Carreon (2026), conforme a la identidad disponible en los commits revisados.
-3. Indicar el repositorio remoto de destino y la visibilidad deseada.
-4. Repetir esta revisión sobre el commit exacto que se proponga enviar.
+3. Destino confirmado: `AstraUhub/AstraQOMS-public-review`, visibilidad pública.
+4. La revisión se repitió sobre el commit publicado; aplicar de nuevo ante cualquier nuevo envío.
 
-No se debe configurar un remoto ni ejecutar `push` hasta que las cuatro decisiones estén resueltas.
+Todo cambio futuro debe repetir los controles de contenido, pruebas y revisión humana antes de enviarse.

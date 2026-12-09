@@ -14,4 +14,4 @@ PYTHONPATH=packages/inspection-read python3 -m unittest discover -s tests -v
 python3 tests/test_document_intake_envelope.py
 ```
 
-La licencia, la autoría y la autorización de publicación siguen pendientes. Este repositorio no tiene remoto configurado.
+Este repositorio se distribuye bajo Apache-2.0. La atribución disponible corresponde a Eduardo Benitez Carreon (2026). La autorización de publicación y el remoto de destino siguen pendientes.

@@ -18,8 +18,8 @@ El commit raíz y los commits internos de procedencia examinados atribuyen el tr
 
 ## Decisiones pendientes
 
-1. Elegir una licencia de redistribución o conservar el repositorio sin licencia pública.
-2. Confirmar autoría/atribución que debe figurar en la publicación.
+1. Licencia adoptada: Apache-2.0; texto completo en `LICENSE`.
+2. Atribución registrada: Eduardo Benitez Carreon (2026), conforme a la identidad disponible en los commits revisados.
 3. Indicar el repositorio remoto de destino y la visibilidad deseada.
 4. Repetir esta revisión sobre el commit exacto que se proponga enviar.
 

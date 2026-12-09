@@ -1,0 +1,46 @@
+# Python and local execution
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+*credential*
+*secret*
+
+# Data, custody, evidence and generated outputs
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.dump.*
+*.bak
+*.backup
+*.zip
+*.tar
+*.gz
+*.pdf
+*.doc
+*.docx
+*.xlsx
+*.csv
+output/
+outputs/
+objects/
+registry/
+backups/
+reports/
+
+# Editor and operating-system files
+.DS_Store
+.vscode/
+.idea/
